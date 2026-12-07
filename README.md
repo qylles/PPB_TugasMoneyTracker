@@ -6,6 +6,9 @@
 |---|---|
 | Selly Aisyah | 5053251002 |
 
+## Tampilan Aplikasi
+![Dashboard Money Tracker](screenshots/Screenshot 2026-12-08 062840.png)
+
 ## Deskripsi Proyek
 
 Money Tracker merupakan aplikasi pencatatan keuangan yang dikembangkan menggunakan Flutter dan bahasa pemrograman Dart. Aplikasi ini menampilkan ringkasan kondisi keuangan pengguna, meliputi total saldo, pemasukan, pengeluaran, serta riwayat transaksi.
