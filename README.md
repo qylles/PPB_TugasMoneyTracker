@@ -23,23 +23,15 @@ Money Tracker merupakan aplikasi pencatatan keuangan yang dikembangkan menggunak
 
 ## Struktur Folder
 
-money_tracker/
-├── lib/
-│   ├── main.dart
-│   ├── models/
-│   │   └── transaction.dart
-│   ├── pages/
-│   │   └── home_page.dart
-│   └── widgets/
-│       ├── header_dashboard.dart
-│       ├── summary_card.dart
-│       └── transaction_tile.dart
-├── test/
-├── android/
-├── ios/
-├── web/
-├── windows/
-├── linux/
-├── macos/
-├── pubspec.yaml
-└── README.md
+```text
+lib/
+├── main.dart
+├── models/
+│   └── transaction.dart
+├── pages/
+│   └── home_page.dart
+└── widgets/
+    ├── header_dashboard.dart
+    ├── summary_card.dart
+    └── transaction_tile.dart
+```
