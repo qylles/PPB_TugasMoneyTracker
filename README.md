@@ -7,7 +7,7 @@
 | Selly Aisyah | 5053251002 |
 
 ## Tampilan Aplikasi
-![Dashboard Money Tracker](screenshots/Screenshot 2026-12-08 062840.png)
+![Dashboard Money Tracker](screenshots/Screenshot%202026-12-08%20062840.png)
 
 ## Deskripsi Proyek
 
